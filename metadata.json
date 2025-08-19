@@ -1,0 +1,5 @@
+{
+  "name": "Translation Test Grader",
+  "description": "An application to help users evaluate the quality of a translation by comparing it to a reference translation using a structured grading system and the Gemini API.",
+  "requestFramePermissions": []
+}
